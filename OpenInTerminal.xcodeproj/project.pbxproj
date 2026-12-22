@@ -15,6 +15,7 @@
 		4725254422680F7C003C50DF /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4725254222680F7C003C50DF /* Log.swift */; };
 		472525592268100F003C50DF /* FinderAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 472525572268100F003C50DF /* FinderAssets.xcassets */; };
 		4725255A2268100F003C50DF /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472525582268100F003C50DF /* FinderSync.swift */; };
+		A1E65B013000000000000001 /* MountedVolumeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E65B013000000000000002 /* MountedVolumeMonitor.swift */; };
 		4725256222681098003C50DF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4725256122681098003C50DF /* AppDelegate.swift */; };
 		472525812268112F003C50DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4725257E2268112F003C50DF /* Assets.xcassets */; };
 		47252586226812AB003C50DF /* OpenInTerminalCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4725251122680E87003C50DF /* OpenInTerminalCore.framework */; };
@@ -157,6 +158,7 @@
 		4725254F22680FEB003C50DF /* OpenInTerminalFinderExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenInTerminalFinderExtension.entitlements; sourceTree = "<group>"; };
 		472525572268100F003C50DF /* FinderAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = FinderAssets.xcassets; sourceTree = "<group>"; };
 		472525582268100F003C50DF /* FinderSync.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		A1E65B013000000000000002 /* MountedVolumeMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountedVolumeMonitor.swift; sourceTree = "<group>"; };
 		4725255F22681098003C50DF /* OpenInTerminal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenInTerminal.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4725256122681098003C50DF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		4725257D2268112F003C50DF /* OpenInTerminal.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = OpenInTerminal.entitlements; sourceTree = "<group>"; };
@@ -278,6 +280,7 @@
 			children = (
 				472525572268100F003C50DF /* FinderAssets.xcassets */,
 				472525582268100F003C50DF /* FinderSync.swift */,
+				A1E65B013000000000000002 /* MountedVolumeMonitor.swift */,
 				4725254E22680FEB003C50DF /* Info.plist */,
 				4725254F22680FEB003C50DF /* OpenInTerminalFinderExtension.entitlements */,
 			);
@@ -634,6 +637,7 @@
 			files = (
 				95187380227DEF89000CCB3A /* OpenNotifier.swift in Sources */,
 				4725255A2268100F003C50DF /* FinderSync.swift in Sources */,
+				A1E65B013000000000000001 /* MountedVolumeMonitor.swift in Sources */,
 				95163CD52269A09D007C006F /* Notifier.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
