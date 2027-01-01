@@ -12,9 +12,13 @@ struct Constants {
     
     /// Identifier
     struct Id {
+        /// App group shared with the Finder extension. Recent macOS releases only grant
+        /// access to a group container whose identifier is prefixed with the signing team
+        /// ID, so this un-prefixed group is no longer usable for storing settings (#294).
         static let Group = "group.wang.jianing.app.OpenInTerminal"
         static let OpenInTerminalLite = "wang.jianing.app.OpenInTerminal-Lite"
         static let OpenInEditorLite = "wang.jianing.app.OpenInEditor-Lite"
+        static let FinderExtension = "wang.jianing.app.OpenInTerminal.OpenInTerminalFinderExtension"
         static let Finder = "com.apple.Finder"
     }
     

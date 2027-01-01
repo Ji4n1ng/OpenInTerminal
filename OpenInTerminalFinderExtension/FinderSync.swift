@@ -45,6 +45,9 @@ class FinderSync: FIFinderSync {
     override func menu(for menuKind: FIMenuKind) -> NSMenu {
         var menu = NSMenu(title: "")
         
+        // pick up settings changed by the main app since the last menu request
+        SharedSettings.load(into: Defaults)
+
         switch menuKind {
 
         case .contextualMenuForContainer,
