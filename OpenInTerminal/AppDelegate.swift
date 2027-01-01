@@ -28,6 +28,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     
     func applicationDidFinishLaunching(_ notification: Notification) {
         DefaultsManager.shared.firstSetup()
+        SharedSettings.startExporting(from: Defaults)
         addObserver()
         terminateOpenInTerminalHelper()
         setStatusItemIcon()

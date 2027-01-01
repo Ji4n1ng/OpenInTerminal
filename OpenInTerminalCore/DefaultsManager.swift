@@ -379,7 +379,9 @@ public class DefaultsManager {
     
     public func removeAllUserDefaults() {
         logw("Remove all UserDefaults")
-        Defaults.removePersistentDomain(forName: Constants.Id.Group)
+        if let domain = Bundle.main.bundleIdentifier {
+            Defaults.removePersistentDomain(forName: domain)
+        }
         Defaults.synchronize()
     }
     
